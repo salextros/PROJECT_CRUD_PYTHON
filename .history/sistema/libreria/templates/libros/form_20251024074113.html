@@ -1,0 +1,17 @@
+<form enctype="multipart/form-data" method="post">
+    {% csrf_token %}
+    {% for campo in formulario %}
+    <div class="mb-3">
+        <label for="titulo" class="form-label">{{ campo.label }}:</label>
+        
+        <input 
+         type="{{ campo.field.widget.input_type}}"
+         class="form-control" 
+         id="titulo" 
+         name="titulo" aria-describedby="HelpId" 
+         placeholder="Titulo del libro">
+       
+    </div>
+  {% endfor %}
+
+</form>    

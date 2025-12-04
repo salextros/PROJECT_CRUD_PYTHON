@@ -1,0 +1,83 @@
+dir
+cd sistema
+dir
+py manage.py
+py manage.py runserver
+PyMySQL --version
+--version PyMySQL
+PYTHON --VERSION
+python --version
+pip install PyMySQL
+pip3 install PyMySQL
+PyMySQL --version
+pip install PyMySQL
+pip install pillow
+pip list
+cls
+py manage.py runserver
+pip list
+doskey /history
+cls
+doskey /history
+cls
+history
+doskey /history > historial_comandos.txt
+
+===================================================================
+
+LINK VIDEO CRUD: https://www.youtube.com/watch?v=ezIj71CX944
+
+LINK VIDEO LOGIN: https://www.youtube.com/watch?v=fDyO2vKrSfw
+
+===================================================================
+
+
+
+========================================================
+🛠️ Pasos para el desarrollo de nuestro proyecto
+========================================================
+
+
+Lenguaje de programación a utilizar
+Presentaremos el lenguaje elegido para construir nuestro sistema, destacando sus ventajas y aplicaciones.
+
+
+¿Qué es un CRUD?
+Explicaremos el concepto de CRUD (Crear, Leer, Actualizar, Eliminar), fundamental en el desarrollo de aplicaciones web.
+
+
+¿Qué es MySQL?
+Introducción al sistema de gestión de bases de datos que utilizaremos para almacenar la información.
+
+
+¿Qué es un framework?
+Definiremos qué es un framework y por qué es útil para acelerar el desarrollo de software.
+
+
+¿Qué es Django?
+Presentaremos Django como el framework elegido, destacando sus características y beneficios.
+
+
+Metas del proyecto
+
+Comprender los conceptos básicos del desarrollo web.
+Implementar un sistema funcional con login y CRUD.
+Aplicar buenas prácticas de programación.
+Finalizar con la entrega de dos vídeos demostrativos.
+
+============================================
+🎥 Vídeos demostrativos del proyecto
+============================================
+
+🔐 Login 
+https://www.youtube.com/watch?v=fDyO2vKrSfw
+
+
+📋 CRUD con Django y MySQL
+https://www.youtube.com/watch?v=ezIj71CX944
+
+
+
+
+
+
